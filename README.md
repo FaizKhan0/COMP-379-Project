@@ -35,3 +35,19 @@ Requires: pandas, numpy, xgboost, scikit-learn, matplotlib
   and whether they are recorded is linked to later career success (leakage).
 - Data: Jeff Sackmann's tennis_atp (CC BY-NC-SA 4.0), via the team repo and
   github.com/Aneeshers/tennis-sackmann-archive (2020-2022 warm-up years).
+
+### Final results (test set 2026, 6,879 matches, evaluated once)
+Models retrained on 2023-2025 with settings chosen on validation.
+
+| Model | Accuracy | Log loss | Brier | ROC-AUC |
+|---|---|---|---|---|
+| Constant 0.5 | 0.4989 | 0.6931 | 0.2500 | 0.5000 |
+| Higher rank wins | 0.6898 | - | - | - |
+| Higher Elo wins | 0.6896 | - | - | - |
+| LR rank only | 0.6893 | 0.5875 | 0.2009 | 0.7563 |
+| LR stage 3 | 0.7034 | 0.5686 | 0.1931 | 0.7753 |
+| NN (32,) | 0.7076 | 0.5680 | 0.1926 | 0.7767 |
+| XGBoost untuned | 0.7145 | 0.5591 | 0.1890 | 0.7852 |
+| XGBoost tuned | 0.7137 | 0.5591 | 0.1890 | 0.7852 |
+
+NN and XGBoost: mean of 3 seeds. Run with `final_test.py`; full output in `final_test_output.txt`.
