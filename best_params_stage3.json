@@ -1,0 +1,38 @@
+{
+  "study_name": "xgb_stage3_warmup_v1",
+  "created": "2026-12-06T00:27:09",
+  "stage": 3,
+  "device": "cuda",
+  "n_trials": 100,
+  "chosen_candidate": "trial 73",
+  "params": {
+    "max_depth": 4,
+    "min_child_weight": 3.158796772781772,
+    "subsample": 0.5677161227646316,
+    "colsample_bytree": 0.9310297515024383,
+    "reg_lambda": 0.36501880280311105,
+    "learning_rate": 0.012117026213517661
+  },
+  "n_trees": 616,
+  "rerun_seeds": [
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "tuned_validation": {
+    "val_logloss": 0.5529401421546936,
+    "logloss_std": 9.741357176921098e-05,
+    "val_acc": 0.7156127588136542,
+    "val_auc": 0.7904319064178145,
+    "val_brier": 0.18676681518554689
+  },
+  "untuned_validation": {
+    "val_logloss": 0.5532311081886292,
+    "logloss_std": 0.00015962890566702145,
+    "val_acc": 0.7147397873531058,
+    "val_auc": 0.7899643870850974,
+    "val_brier": 0.18693944811820984
+  }
+}

@@ -12,10 +12,15 @@ print(f"Stage {STAGE}: {X_train.shape[1]} features, {len(X_train)} train rows, {
 model = XGBClassifier(
     objective="binary:logistic",
     eval_metric="logloss",
-    n_estimators=2000, early_stopping_rounds=50,   # early stopping picks the real number of trees
-    learning_rate=0.05, max_depth=4,
-    min_child_weight=5, subsample=0.8, colsample_bytree=0.8,
-    reg_lambda=1.0, random_state=42,
+    n_estimators=5000, early_stopping_rounds=50,   # early stopping picks the real number of trees (~616)
+    max_depth=4,
+    min_child_weight=3.158796772781772,
+    subsample=0.5677161227646316,
+    colsample_bytree=0.9310297515024383,
+    reg_lambda=0.36501880280311105,
+    learning_rate=0.012117026213517661,
+    tree_method="hist", device="cuda",             # GPU, the same as tuning
+    random_state=42,
 )
 model.fit(X_train, y_train, eval_set=[(X_val, y_val)], verbose=100)
 print("Best number of trees:", model.best_iteration + 1)
