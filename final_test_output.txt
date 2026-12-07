@@ -1,0 +1,167 @@
+(base) PS C:\Users\sean_\dev\ML_L\Final Project> & 'C:\Users\sean_\AppData\Local\Microsoft\WindowsApps\python3.13.exe' final_test.py
+Fit on 53775 matches (2023-2025), test on 6879 matches (2026), 30 features
+
+--- FINAL Constant 0.5 - test ---
+Accuracy : 0.4989097252507632
+Log loss : 0.6931471805599453
+Brier    : 0.25
+ROC-AUC  : 0.5
+[[   0 3447]
+ [   0 3432]]
+Calibration (predicted -> actual A-win rate):
+  predicted 0.50  ->  actual 0.50
+C:\Users\sean_\dev\ML_L\Final Project\EVAL.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+Higher rank wins: test accuracy 0.6898 (ties: 131)
+Higher Elo wins: test accuracy 0.6896 (ties: 4)
+--- FINAL LR rank only - test ---
+Accuracy : 0.6893443814507922
+Log loss : 0.5875029633261967
+Brier    : 0.20087471024543702
+ROC-AUC  : 0.7563491411402639
+[[2320 1127]
+ [1010 2422]]
+Calibration (predicted -> actual A-win rate):
+  predicted 0.14  ->  actual 0.15
+  predicted 0.25  ->  actual 0.25
+  predicted 0.33  ->  actual 0.31
+  predicted 0.40  ->  actual 0.39
+  predicted 0.48  ->  actual 0.44
+  predicted 0.54  ->  actual 0.52
+  predicted 0.61  ->  actual 0.61
+  predicted 0.68  ->  actual 0.70
+  predicted 0.75  ->  actual 0.77
+  predicted 0.85  ->  actual 0.85
+C:\Users\sean_\dev\ML_L\Final Project\EVAL.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+--- FINAL LR stage 3 - test ---
+Accuracy : 0.7034452682075883
+Log loss : 0.5686074104740988
+Brier    : 0.19312760470639728
+ROC-AUC  : 0.7753144012935136
+[[2433 1014]
+ [1026 2406]]
+Calibration (predicted -> actual A-win rate):
+  predicted 0.11  ->  actual 0.14
+  predicted 0.21  ->  actual 0.19
+  predicted 0.30  ->  actual 0.32
+  predicted 0.38  ->  actual 0.37
+  predicted 0.46  ->  actual 0.45
+  predicted 0.54  ->  actual 0.52
+  predicted 0.61  ->  actual 0.62
+  predicted 0.69  ->  actual 0.68
+  predicted 0.78  ->  actual 0.80
+  predicted 0.89  ->  actual 0.90
+C:\Users\sean_\dev\ML_L\Final Project\EVAL.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+--- FINAL NN (32,) - test ---
+Accuracy : 0.7072248873382759
+Log loss : 0.5687028440741976
+Brier    : 0.19297057893643912
+ROC-AUC  : 0.7759012938516855
+[[2413 1034]
+ [ 980 2452]]
+Calibration (predicted -> actual A-win rate):
+  predicted 0.11  ->  actual 0.13
+  predicted 0.21  ->  actual 0.22
+  predicted 0.30  ->  actual 0.30
+  predicted 0.38  ->  actual 0.36
+  predicted 0.46  ->  actual 0.45
+  predicted 0.55  ->  actual 0.55
+  predicted 0.63  ->  actual 0.60
+  predicted 0.71  ->  actual 0.69
+  predicted 0.80  ->  actual 0.80
+  predicted 0.89  ->  actual 0.89
+C:\Users\sean_\dev\ML_L\Final Project\EVAL.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+--- FINAL XGBoost untuned - test ---
+Accuracy : 0.7140572757668265
+Log loss : 0.5591213703155518
+Brier    : 0.18901652097702026
+ROC-AUC  : 0.7852940684207003
+[[2453  994]
+ [ 973 2459]]
+Calibration (predicted -> actual A-win rate):
+  predicted 0.11  ->  actual 0.12
+  predicted 0.21  ->  actual 0.21
+  predicted 0.30  ->  actual 0.28
+  predicted 0.38  ->  actual 0.39
+  predicted 0.46  ->  actual 0.43
+  predicted 0.54  ->  actual 0.54
+  predicted 0.62  ->  actual 0.63
+  predicted 0.70  ->  actual 0.68
+  predicted 0.79  ->  actual 0.82
+  predicted 0.89  ->  actual 0.90
+C:\Users\sean_\dev\ML_L\Final Project\EVAL.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+--- FINAL XGBoost tuned - test ---
+Accuracy : 0.7131850559674371
+Log loss : 0.5591505765914917
+Brier    : 0.18908967077732086
+ROC-AUC  : 0.7850904776492243
+[[2444 1003]
+ [ 970 2462]]
+Calibration (predicted -> actual A-win rate):
+  predicted 0.11  ->  actual 0.12
+  predicted 0.21  ->  actual 0.21
+  predicted 0.30  ->  actual 0.28
+  predicted 0.38  ->  actual 0.38
+  predicted 0.46  ->  actual 0.44
+  predicted 0.54  ->  actual 0.54
+  predicted 0.62  ->  actual 0.63
+  predicted 0.70  ->  actual 0.68
+  predicted 0.79  ->  actual 0.81
+  predicted 0.89  ->  actual 0.90
+C:\Users\sean_\dev\ML_L\Final Project\EVAL.py:27: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+================ FINAL TEST RESULTS (2026, used once) ================
+                      model  accuracy  log_loss  brier    auc  accuracy_std  log_loss_std  seeds
+               Constant 0.5    0.4989    0.6931 0.2500 0.5000        0.0000        0.0000      1
+           Higher rank wins    0.6898       NaN    NaN    NaN        0.0000           NaN      1
+            Higher Elo wins    0.6896       NaN    NaN    NaN        0.0000           NaN      1
+               LR rank only    0.6893    0.5875 0.2009 0.7563        0.0000        0.0000      1
+           LR stage 3 (C=1)    0.7034    0.5686 0.1931 0.7753        0.0000        0.0000      1
+      NN (32,), alpha=0.001    0.7076    0.5680 0.1926 0.7767        0.0016        0.0014      3
+XGBoost untuned (173 trees)    0.7145    0.5591 0.1890 0.7852        0.0008        0.0000      3
+  XGBoost tuned (616 trees)    0.7137    0.5591 0.1890 0.7852        0.0004        0.0001      3
+
+================ BREAKDOWN: XGBoost tuned on test ================
+
+By surface:
+         matches  accuracy  log_loss
+surface
+Carpet        62    0.7258    0.5579
+Clay        2429    0.7131    0.5691
+Grass         61    0.7705    0.4667
+Hard        4327    0.7123    0.5549
+
+By is_M25:
+        matches  accuracy  log_loss
+is_M25
+0          4353    0.6997    0.5739
+1          2526    0.7363    0.5338
+
+By rank_gap:
+          matches  accuracy  log_loss
+rank_gap
+close        1698    0.6137    0.6550
+moderate     2883    0.6857    0.5944
+large        1975    0.8071    0.4704
+huge          323    0.9071    0.2826
+
+By experience:
+                          matches  accuracy  log_loss
+experience
+a newcomer (<10 matches)     1479    0.7843    0.4713
+both experienced             5400    0.6937    0.5832
+
+By confidence:
+            matches  accuracy  log_loss
+confidence
+50-60%         1743    0.5600    0.6825
+60-70%         1679    0.6492    0.6478
+70-80%         1608    0.7587    0.5495
+80-100%        1849    0.8761    0.3708
+
+Saved: final_test_results.csv and calibration_FINAL_*.png
